@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 
 const MAX_FILE_SIZE = 25 * 1024 * 1024;
 const MAX_FILES = 10;
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://convert-hub-mtm8.onrender.com";
 
 const ALLOWED_INPUTS = [
   "jpg", "jpeg", "png", "webp",
